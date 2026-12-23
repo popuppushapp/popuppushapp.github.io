@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://popuppushapp.github.io/sitemap.xml

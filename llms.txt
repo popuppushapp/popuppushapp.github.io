@@ -1,0 +1,39 @@
+# PopupPush
+
+> PopupPush is a platform for managing your screens: menus, offers, matches and sound, from one app.
+> PopupPush منصة لإدارة شاشاتك: المنيو والعروض والمباريات والصوت، من تطبيق واحد.
+
+PopupPush does not provide channels or broadcasts. Matches play from your own subscription.
+PopupPush لا يوفّر قنوات ولا بثاً. المباريات تُعرض من اشتراك مكانك.
+
+## Features
+- [What is PopupPush?](https://popuppushapp.github.io/en/about/): PopupPush is a platform for managing your screens: menus, offers, matches and sound, from one app.
+- [What is the PopupPush video wall?](https://popuppushapp.github.io/en/video-wall/): A feature that joins your screens into one big picture with a tap in the PopupPush app. Another tap sends each screen back to its own content.
+- [How do offers appear during a match?](https://popuppushapp.github.io/en/offers-during-match/): The match shrinks slightly and your offer appears around it while the match plays on. You pick the layout in the PopupPush app.
+- [What does the smart menu do?](https://popuppushapp.github.io/en/smart-menu/): The menu switches by time of day. When an item runs out, you tap it in the PopupPush app and "Sold out" shows on every screen.
+- [How do you control the sound in each zone?](https://popuppushapp.github.io/en/sound-zones/): From the PopupPush app: turn the sound up in one zone and down in another. Each zone on its own.
+- [How do you show two matches at the same time?](https://popuppushapp.github.io/en/two-matches/): You pick a match in the PopupPush app and send it to any screen: "Sport 1" on one screen and "Sport 2" on another.
+- [What do you manage from the PopupPush app?](https://popuppushapp.github.io/en/phone-control/): Matches, offers, menu and sound: you choose what each screen shows, from one app or from the dashboard.
+- [How does automatic scheduling work?](https://popuppushapp.github.io/en/scheduling/): You set what shows and when, and the content changes automatically by time and day.
+- [What is the offer studio?](https://popuppushapp.github.io/en/offer-studio/): You write the offer, AI prepares designs to choose from, and you show the design on your screens.
+- [How do order calls and voice calls work?](https://popuppushapp.github.io/en/order-call/): The number of a ready order appears on the screen and is called out: "Your order is ready." Voice call reads out any message you write on your screens.
+- [How do you manage the screens of every branch?](https://popuppushapp.github.io/en/all-branches/): From one account: you see what each branch is showing now, you change content across branches, and each manager sees their own branch.
+- [How does the prayer time pause work?](https://popuppushapp.github.io/en/prayer-time/): Screens pause automatically at prayer time, then go back automatically to what they were showing.
+
+## الميزات
+- [ما هي PopupPush؟](https://popuppushapp.github.io/about/): PopupPush منصة لإدارة شاشاتك: المنيو والعروض والمباريات والصوت، من تطبيق واحد.
+- [ما هو جدار الفيديو في PopupPush؟](https://popuppushapp.github.io/video-wall/): ميزة تجمع شاشاتك في صورة واحدة كبيرة بلمسة من تطبيق PopupPush، ولمسة ثانية ترجّع كل شاشة إلى محتواها.
+- [كيف تظهر العروض أثناء المباراة؟](https://popuppushapp.github.io/offers-during-match/): تصغر المباراة قليلاً ويظهر عرضك حولها، والمباراة مستمرة. الشكل تختاره من تطبيق PopupPush.
+- [ماذا يفعل المنيو الذكي؟](https://popuppushapp.github.io/smart-menu/): المنيو يتبدّل حسب الوقت، وعندما يخلص صنف تلمسه في تطبيق PopupPush فيظهر «نفد» على كل الشاشات.
+- [كيف تتحكّم بالصوت في كل منطقة؟](https://popuppushapp.github.io/sound-zones/): من تطبيق PopupPush: ارفع الصوت في منطقة واخفضه في الثانية. كل منطقة لوحدها.
+- [كيف تُعرض مباراتان في الوقت نفسه؟](https://popuppushapp.github.io/two-matches/): تختار المباراة من تطبيق PopupPush وترسلها إلى أي شاشة: «رياضة ١» على شاشة و«رياضة ٢» على شاشة ثانية.
+- [ماذا تدير من تطبيق PopupPush؟](https://popuppushapp.github.io/phone-control/): المباريات والعروض والمنيو والصوت: تختار ماذا تعرض كل شاشة، من تطبيق واحد أو من لوحة التحكم.
+- [كيف تعمل الجدولة التلقائية؟](https://popuppushapp.github.io/scheduling/): تحدّد ماذا يُعرض ومتى، والمحتوى يتغيّر تلقائياً حسب الوقت واليوم.
+- [ما هو استوديو العروض؟](https://popuppushapp.github.io/offer-studio/): تكتب العرض، والذكاء الاصطناعي يجهّز تصاميم تختار منها، ثم تعرض التصميم على شاشاتك.
+- [كيف يعمل نداء الطلب والنداء الصوتي؟](https://popuppushapp.github.io/order-call/): رقم الطلب الجاهز يظهر على الشاشة ويُنادى بالصوت: «طلبك جاهز». والنداء الصوتي يقرأ أي رسالة تكتبها على شاشاتك.
+- [كيف تدير شاشات كل الفروع؟](https://popuppushapp.github.io/all-branches/): من حساب واحد: ترى ماذا يعرض كل فرع الآن، وتغيّر المحتوى على الفروع، وكل مدير يرى فرعه.
+- [كيف يعمل الإيقاف وقت الصلاة؟](https://popuppushapp.github.io/prayer-time/): الشاشات تتوقف تلقائياً وقت الصلاة، ثم تعود تلقائياً إلى ما كانت تعرضه.
+
+## Contact
+- https://popuppush.com
+- info@popuppush.com
