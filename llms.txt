@@ -17,7 +17,7 @@ PopupPush لا يوفّر قنوات ولا بثاً. المباريات تُع�
 - [How does automatic scheduling work?](https://popuppushapp.github.io/en/scheduling/): You set what shows and when, and the content changes automatically by time and day.
 - [What is the offer studio?](https://popuppushapp.github.io/en/offer-studio/): You write the offer, AI prepares designs to choose from, and you show the design on your screens.
 - [How do order calls and voice calls work?](https://popuppushapp.github.io/en/order-call/): The number of a ready order appears on the screen and is called out: "Your order is ready." Voice call reads out any message you write on your screens.
-- [How do you manage the screens of every branch?](https://popuppushapp.github.io/en/all-branches/): From one account: you see what each branch is showing now, you change content across branches, and each manager sees their own branch.
+- [How do you manage the screens of every branch?](https://popuppushapp.github.io/en/all-branches/): From one account: you see what each branch is showing, you change content across branches, and each manager sees their own branch.
 - [How does the prayer time pause work?](https://popuppushapp.github.io/en/prayer-time/): Screens pause automatically at prayer time, then go back automatically to what they were showing.
 
 ## الميزات
@@ -31,7 +31,7 @@ PopupPush لا يوفّر قنوات ولا بثاً. المباريات تُع�
 - [كيف تعمل الجدولة التلقائية؟](https://popuppushapp.github.io/scheduling/): تحدّد ماذا يُعرض ومتى، والمحتوى يتغيّر تلقائياً حسب الوقت واليوم.
 - [ما هو استوديو العروض؟](https://popuppushapp.github.io/offer-studio/): تكتب العرض، والذكاء الاصطناعي يجهّز تصاميم تختار منها، ثم تعرض التصميم على شاشاتك.
 - [كيف يعمل نداء الطلب والنداء الصوتي؟](https://popuppushapp.github.io/order-call/): رقم الطلب الجاهز يظهر على الشاشة ويُنادى بالصوت: «طلبك جاهز». والنداء الصوتي يقرأ أي رسالة تكتبها على شاشاتك.
-- [كيف تدير شاشات كل الفروع؟](https://popuppushapp.github.io/all-branches/): من حساب واحد: ترى ماذا يعرض كل فرع الآن، وتغيّر المحتوى على الفروع، وكل مدير يرى فرعه.
+- [كيف تدير شاشات كل الفروع؟](https://popuppushapp.github.io/all-branches/): من حساب واحد: ترى ماذا يعرض كل فرع، وتغيّر المحتوى على الفروع، وكل مدير يرى فرعه.
 - [كيف يعمل الإيقاف وقت الصلاة؟](https://popuppushapp.github.io/prayer-time/): الشاشات تتوقف تلقائياً وقت الصلاة، ثم تعود تلقائياً إلى ما كانت تعرضه.
 
 ## Contact
