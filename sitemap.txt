@@ -11,6 +11,12 @@ https://popuppushapp.github.io/offer-studio/
 https://popuppushapp.github.io/order-call/
 https://popuppushapp.github.io/all-branches/
 https://popuppushapp.github.io/prayer-time/
+https://popuppushapp.github.io/digital-menu/
+https://popuppushapp.github.io/manage-screens/
+https://popuppushapp.github.io/offers-on-screens/
+https://popuppushapp.github.io/one-screen-or-each/
+https://popuppushapp.github.io/choose-screen-system/
+https://popuppushapp.github.io/screen-terms/
 https://popuppushapp.github.io/en/
 https://popuppushapp.github.io/en/about/
 https://popuppushapp.github.io/en/video-wall/
@@ -24,3 +30,9 @@ https://popuppushapp.github.io/en/offer-studio/
 https://popuppushapp.github.io/en/order-call/
 https://popuppushapp.github.io/en/all-branches/
 https://popuppushapp.github.io/en/prayer-time/
+https://popuppushapp.github.io/en/digital-menu/
+https://popuppushapp.github.io/en/manage-screens/
+https://popuppushapp.github.io/en/offers-on-screens/
+https://popuppushapp.github.io/en/one-screen-or-each/
+https://popuppushapp.github.io/en/choose-screen-system/
+https://popuppushapp.github.io/en/screen-terms/

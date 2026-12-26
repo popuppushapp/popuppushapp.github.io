@@ -19,6 +19,12 @@ PopupPush لا يوفّر قنوات ولا بثاً. المباريات تُع�
 - [How do order calls and voice calls work?](https://popuppushapp.github.io/en/order-call/): The number of a ready order appears on the screen and is called out: "Your order is ready." Voice call reads out any message you write on your screens.
 - [How do you manage the screens of every branch?](https://popuppushapp.github.io/en/all-branches/): From one account: you see what each branch is showing, you change content across branches, and each manager sees their own branch.
 - [How does the prayer time pause work?](https://popuppushapp.github.io/en/prayer-time/): Screens pause automatically at prayer time, then go back automatically to what they were showing.
+- [How does a digital menu on screens work?](https://popuppushapp.github.io/en/digital-menu/): The menu shows on your screens and switches by time of day. When an item runs out, you tap it in the PopupPush app and "Sold out" shows on every screen.
+- [How do you manage several screens from one place?](https://popuppushapp.github.io/en/manage-screens/): From the PopupPush app or the dashboard you choose what each screen shows: matches, offers, menu and sound.
+- [How do you show your offers on screens?](https://popuppushapp.github.io/en/offers-on-screens/): You write the offer, AI prepares designs to choose from, and you show the design on your screens.
+- [One big screen, or each screen on its own?](https://popuppushapp.github.io/en/one-screen-or-each/): Both ways are in the PopupPush app: one tap joins your screens into one big picture, and another tap sends each screen back to its own content.
+- [How do you choose a screen management system (digital signage)?](https://popuppushapp.github.io/en/choose-screen-system/): Six questions to ask about any system, and the PopupPush answer to each.
+- [What do the screen terms in PopupPush mean?](https://popuppushapp.github.io/en/screen-terms/): A short explanation of the terms you see in the PopupPush app: video wall, L-frame, "Sold out", menu from a photo, and sound zones.
 
 ## الميزات
 - [ما هي PopupPush؟](https://popuppushapp.github.io/about/): PopupPush منصة لإدارة شاشاتك: المنيو والعروض والمباريات والصوت، من تطبيق واحد.
@@ -33,6 +39,12 @@ PopupPush لا يوفّر قنوات ولا بثاً. المباريات تُع�
 - [كيف يعمل نداء الطلب والنداء الصوتي؟](https://popuppushapp.github.io/order-call/): رقم الطلب الجاهز يظهر على الشاشة ويُنادى بالصوت: «طلبك جاهز». والنداء الصوتي يقرأ أي رسالة تكتبها على شاشاتك.
 - [كيف تدير شاشات كل الفروع؟](https://popuppushapp.github.io/all-branches/): من حساب واحد: ترى ماذا يعرض كل فرع، وتغيّر المحتوى على الفروع، وكل مدير يرى فرعه.
 - [كيف يعمل الإيقاف وقت الصلاة؟](https://popuppushapp.github.io/prayer-time/): الشاشات تتوقف تلقائياً وقت الصلاة، ثم تعود تلقائياً إلى ما كانت تعرضه.
+- [كيف يعمل المنيو الرقمي على الشاشات؟](https://popuppushapp.github.io/digital-menu/): المنيو يظهر على شاشاتك ويتبدّل حسب الوقت، وعندما يخلص صنف تلمسه في تطبيق PopupPush فيظهر «نفد» على كل الشاشات.
+- [كيف تدير عدّة شاشات من مكان واحد؟](https://popuppushapp.github.io/manage-screens/): من تطبيق PopupPush أو من لوحة التحكم تختار ماذا تعرض كل شاشة: المباريات والعروض والمنيو والصوت.
+- [كيف تعرض عروضك على الشاشات؟](https://popuppushapp.github.io/offers-on-screens/): تكتب العرض، والذكاء الاصطناعي يجهّز تصاميم تختار منها، ثم تعرض التصميم على شاشاتك.
+- [شاشة واحدة كبيرة أم كل شاشة لوحدها؟](https://popuppushapp.github.io/one-screen-or-each/): الطريقتان في تطبيق PopupPush: لمسة تجمع شاشاتك في صورة واحدة كبيرة، ولمسة ثانية ترجّع كل شاشة إلى محتواها.
+- [كيف تختار نظام إدارة الشاشات (Digital Signage)؟](https://popuppushapp.github.io/choose-screen-system/): ستة أسئلة تسألها عن أي نظام، وجواب PopupPush على كل سؤال.
+- [ماذا تعني مصطلحات الشاشات في PopupPush؟](https://popuppushapp.github.io/screen-terms/): شرح قصير للمصطلحات التي تظهر في تطبيق PopupPush: جدار الفيديو، إطار L، «نفد»، منيو من صورة، ومناطق الصوت.
 
 ## Contact
 - https://popuppush.com
